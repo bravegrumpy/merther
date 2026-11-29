@@ -43,6 +43,6 @@ jobs:
         with:
           api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
           cleanup: false
-          neocities_supporter: true
+          neocities_supporter: false
           preview_before_deploy: true
           dist_dir: dist
