@@ -1,6 +1,7 @@
 ---
 import FicRing from "@/components/FicWebRing.astro";
 import FandomRing from "@/components/FandomRing.astro";
+import NullRing from "./NullRing.astro";
 ---
 
 <div class="webring">
@@ -14,7 +15,7 @@ import FandomRing from "@/components/FandomRing.astro";
         <FandomRing />
     </div>
     <div class="nullring">
-        <script src="https://nuthead.neocities.org/ring/ring.js"></script> 
+        <NullRing />
     </div>
 </div>
 
@@ -28,5 +29,9 @@ import FandomRing from "@/components/FandomRing.astro";
         justify-content: center;
         align-items: center;
         gap: 50px;
+    }
+    .nullring {
+        border: 2px solid greenyellow;
+        border-radius: 5px;
     }
 </style>
