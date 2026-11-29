@@ -1,8 +1,11 @@
 ---
-title: "Chapter Two"
+title: "Draft 2"
 chapter: 2
 role: content
 ---
+
+Chapter One 
+------------
 
 Will is just about the best thing to have ever happened to me. Like seriously. I mean, sure he is hot and all, but he knows _that_ already. What I mean is that he seems to understand me in a way that the others in the HUT Nut Houseee! (Our appartment in the lower Bronx), just don’t.
 
