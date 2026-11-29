@@ -51,8 +51,8 @@ const AO3TagList: Array<tagType | string> = [
     { type: "rating", text: "Explicit", href: "https://archiveofourown.org/tags/Explicit/works"},
     { type: "warning", text: "Rape/Non-Con", href: "https://archiveofourown.org/tags/Rape*s*Non-Con/works" }, 
     { type: "warning", text: "Graphic Depictions Of Violence", href: "https://archiveofourown.org/tags/Graphic%20Depictions%20Of%20Violence/works" }, 
-    { type: "warning", text: "Underage Sex" }, 
-    { type: "warning", text: "Major Character Death" },
+    { type: "warning", text: "Underage Sex", href: "https://archiveofourown.org/tags/Underage%20Sex/works" }, 
+    { type: "warning", text: "Major Character Death", href: "https://archiveofourown.org/tags/Major%20Character%20Death/works" },
     { type: "category", text: "F/F" }, 
     { type: "category", text: "F/M" }, 
     { type: "category", text: "M/M" },
@@ -72,8 +72,8 @@ const AO3TagList: Array<tagType | string> = [
     {type: "character", text: "Leon (Merlin)"},
     {type: "character", text: "George (Merlin)"},
     { type: "character", text: "Gwaine (Merlin)" },
-    "Percival (Merlin)",
-    "Hurt/Comfort", 
+    { type: "character", text: "Percival (Merlin)"},
+    { type: "tag", text: "Hurt/Comfort", href: "https://archiveofourown.org/tags/Hurt*s*Comfort/works"}, 
     "Lancelot is alive", 
     "Canon Era Everyone Knows About Merlin's Magic Except Arthur Pendragon (Merlin)",
     "CPTSD", 
@@ -118,7 +118,9 @@ const AO3TagList: Array<tagType | string> = [
     "Rape Fantasy", 
     "Femdom",
     "Underage Rape/Non-con", 
-    "Sibling Incest" 
+    "Sibling Incest",
+    "Work in Progrss",
+    "On Hiatus"
 ]
 ---
 <Layout headTitle={headTitle} pageTitle={pageTitle} secondaryLinks={secondaryLinks} bottomLine={true} link={bravegrumpyLink} >

@@ -8,13 +8,15 @@ import { Icon } from "astro-icon/components";
 
 import { getCollection, getEntry, render } from "astro:content"
 
-import { mainLinks } from "@/scripts/data"
+import { mainLinks, secondaryLinks } from "@/scripts/data"
+const bravegrumpyLink = "https://archiveofourown.org/users/Bravegrumpy/pseuds/BraveGrumpy"
 
 const swagger = await getCollection('swagger');
 swagger.sort((a, b) => a.data.chapter - b.data.chapter);
 ---
 
-<Layout mainLinks={mainLinks}>
+<Layout mainLinks={mainLinks} bottomLine={true} link=
+{bravegrumpyLink}>
     {
         swagger.map(async (chapter) => {
             const { Content: Ch } = await render(chapter)
