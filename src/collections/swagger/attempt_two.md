@@ -4,9 +4,6 @@ chapter: 2
 role: content
 ---
 
-Chapter Two
------------
-
 Will is just about the best thing to have ever happened to me. Like seriously. I mean, sure he is hot and all, but he knows _that_ already. What I mean is that he seems to understand me in a way that the others in the HUT Nut Houseee! (Our appartment in the lower Bronx), just don’t.
 
 Let me explain. I am the pianist in our band. My grandma moved to Ft Lauderdale, and left me her rent-controlled apartment. While she is still alive, I can sublet the place from her. Steve, Will, Mason and I (Stanley) live together in the 3 bedroom place. We make ends meet, most of the time. We eat well when we can get our crew and equipment down to Time-Square for all the rich-people and tourists. We don’t play in any kind of venue, but our spot, two blocks north of Time-Square, is a place where some of the wealthiest people in the world think is an “out-of-the-way hideout”. They sometimes drop hunods into Mason’s guitar box.
