@@ -3,26 +3,48 @@ import Layout from "@/layouts/Layout.astro"
 import { Debug } from "astro:components"
 import { FallbackContent } from "@/components/react/Components"
 
-import { Chapter } from "@/components/react/Chapters"
+import { Chapter, ChapterNav, ChapterInfo } from "@/components/react/Chapters"
 import { Icon } from "astro-icon/components";
 
 import { getCollection, getEntry, render } from "astro:content"
 
-import { mainLinks, secondaryLinks } from "@/scripts/data"
+import { mainLinks } from "@/scripts/data"
 const bravegrumpyLink = "https://archiveofourown.org/users/Bravegrumpy/pseuds/BraveGrumpy"
 
 const swagger = await getCollection('swagger');
 swagger.sort((a, b) => a.data.chapter - b.data.chapter);
+
+const chapters = swagger.map((ch) => ch.data);
+const chNav = chapters.map((ch) => {
+    const newCh = {
+        ...ch, 
+        href: `#chapter${ch.chapter}`, 
+        text: `${ch.title}`, 
+        id: `chapter${ch.chapter}`
+    }
+    console.log(newCh);
+    return newCh
+})
+
 ---
 
 <Layout mainLinks={mainLinks} bottomLine={true} link=
 {bravegrumpyLink}>
+    <ChapterNav chapters={chNav} icons={true} client:only="react" />
     {
         swagger.map(async (chapter) => {
-            const { Content: Ch } = await render(chapter)
+            const { Content: Ch, remarkPluginFrontmatter } = await render(chapter);
+            const readingTime = remarkPluginFrontmatter.minutesRead;
             return (<>
-                <Chapter articleId={chapter.id} chapterNameHeading={chapter.data.title}>
-                <Ch />
+                <Chapter articleId={`chapter${chapter.data.chapter}`} chapterNameHeading={chapter.data.title} chapterNameHeading={chapter.data.title} preambleTopLine="start" anchorClass="menu back-to-top" backToTopButton={false}>
+                    <span slot="previousIcon">
+                        <Icon name="hugeicons:arrow-turn-backward" width={32} height={32} aria-labelledby="Previous Chapter" />
+                    </span>
+                    <span slot="nextIcon">
+                        <Icon name="hugeicons:arrow-turn-forward" width={32} height={32} aria-labelledby="Next Chapter" />
+                    </span>
+                    <ChapterInfo readingTime={readingTime} pubDate={new Date()} href="#" AnchorText="all" published={false} />
+                    <Ch />
                 </Chapter>
             </>)
         })
